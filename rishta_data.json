@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mahnoor",
+    "age": 23,
+    "education": "Masters",
+    "city": "",
+    "preferences": "height: 6 ft\ncity: karachi\ngender: Male"
+  },
+  {
+    "name": "Shahrukh Khan",
+    "age": 50,
+    "education": "Intermediate",
+    "city": "Mumbai",
+    "preferences": "age: 20\neducation: masters\n"
+  },
+  {
+    "name": "Osama ",
+    "age": 30,
+    "education": "Matric",
+    "city": "Karachi",
+    "preferences": "age: 25\neducation: intermediate\n"
+  },
+  {
+    "name": "Simra",
+    "age": 18,
+    "education": "Matric",
+    "city": "Karachi",
+    "preferences": "age: 28\neducation: intermediate\n"
+  }
+]
